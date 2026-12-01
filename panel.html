@@ -39,7 +39,7 @@ fetch("estado.json?" + Date.now()).then(r => r.json()).then(e => {
     q(".barra").setAttribute("aria-valuenow", d.cola);
     q(".barra").setAttribute("aria-valuemax", lleno);
     q(".barra").classList.toggle("poca", d.cola <= 2);
-    q("[data-hora]").textContent = "cada día a las " + d.hora;
+    q("[data-hora]").textContent = "a diario · " + d.hora;
     q("[data-titulo]").textContent = d.siguiente ? d.siguiente.titulo : "Cola vacía";
     q("[data-cuando]").textContent = d.siguiente ? fmt(d.siguiente.cuando) : "–";
     q("[data-ultimo]").textContent = d.ultimo ? d.ultimo.titulo + " · " + fmt(d.ultimo.cuando) : "–";

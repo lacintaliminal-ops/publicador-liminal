@@ -13,7 +13,7 @@ nav a[aria-current=page]{color:var(--fg);border-bottom-color:var(--acento)}
 .red header{display:flex;align-items:center;gap:12px;margin-bottom:16px}
 .red header svg{width:32px;height:32px;flex:none}
 .red header h2{margin:0;color:var(--fg);font-size:1.15rem}
-.red header .hora{margin-left:auto;color:var(--sub);font-size:.9rem}
+.red header .hora{margin-left:auto;color:var(--sub);font-size:.85rem;white-space:nowrap}
 .cifra{display:flex;justify-content:space-between;align-items:baseline;font-size:.95rem;color:var(--sub)}
 .cifra strong{font-size:1.6rem;color:var(--fg);font-variant-numeric:tabular-nums}
 .barra{height:10px;background:var(--pista);border-radius:5px;overflow:hidden;margin:8px 0 18px}
