@@ -1,5 +1,26 @@
-:root{--bg:#101010;--fg:#e8e4da;--sub:#a9a39a;--acento:#d9b44a}
+:root{--bg:#101010;--fg:#e8e4da;--sub:#a9a39a;--acento:#d9b44a;--tarjeta:#1a1918;--borde:#2c2a27;--pista:#2a2825;--mal:#e5604d}
 body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 Georgia,serif}
-main{max-width:720px;margin:0 auto;padding:48px 16px}
+main{max-width:720px;margin:0 auto;padding:32px 16px 48px}
 h1{font-size:2rem;margin:0 0 .3em}h2{font-size:1.2rem;margin-top:2em;color:var(--acento)}
 a{color:var(--acento)}p.sub{color:var(--sub)}footer{margin-top:3em;color:var(--sub);font-size:.9rem}
+nav{border-bottom:1px solid var(--borde)}
+nav ul{max-width:720px;margin:0 auto;padding:0 16px;display:flex;gap:4px;list-style:none}
+nav a{display:block;padding:14px 12px 12px;color:var(--sub);text-decoration:none;border-bottom:2px solid transparent}
+nav a:hover{color:var(--fg)}
+nav a[aria-current=page]{color:var(--fg);border-bottom-color:var(--acento)}
+.redes{display:grid;gap:16px;margin-top:24px}
+.red{background:var(--tarjeta);border:1px solid var(--borde);border-radius:12px;padding:20px}
+.red header{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.red header svg{width:32px;height:32px;flex:none}
+.red header h2{margin:0;color:var(--fg);font-size:1.15rem}
+.red header .hora{margin-left:auto;color:var(--sub);font-size:.9rem}
+.cifra{display:flex;justify-content:space-between;align-items:baseline;font-size:.95rem;color:var(--sub)}
+.cifra strong{font-size:1.6rem;color:var(--fg);font-variant-numeric:tabular-nums}
+.barra{height:10px;background:var(--pista);border-radius:5px;overflow:hidden;margin:8px 0 18px}
+.barra span{display:block;height:100%;border-radius:5px;background:var(--acento);transition:width .6s}
+.barra.poca span{background:var(--mal)}
+dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:.95rem}
+dt{color:var(--sub)}dd{margin:0}
+.aviso{margin-top:14px;padding:8px 12px;border-radius:8px;font-size:.9rem;background:#3a1f1a;color:#f3c3b8}
+.actualizado{margin-top:20px;color:var(--sub);font-size:.85rem}
+@media (min-width:640px){.redes{grid-template-columns:1fr 1fr}}
