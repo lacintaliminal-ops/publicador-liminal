@@ -1,1 +1,29 @@
-{"actualizado":"2026-12-01T18:00:00+01:00","tanda":8,"redes":{"instagram":{"hora":"9:00","cola":7,"siguiente":{"titulo":"El Anómalo: solo se acerca cuando te paras","cuando":"2026-12-02T09:00:00+01:00"},"ultimo":{"titulo":"Nivel 10: el campo donde no debes cavar","cuando":"2026-12-01T16:33:00+01:00"},"error":false},"youtube":{"hora":"10:05","cola":8,"siguiente":{"titulo":"Nivel 10: el campo donde no debes cavar","cuando":"2026-12-04T10:05:00+01:00"},"ultimo":null,"error":false}}}
+{
+ "actualizado": "2026-12-01T18:54:27+01:00",
+ "tanda": 8,
+ "redes": {
+  "instagram": {
+   "hora": "9:00",
+   "cola": 7,
+   "siguiente": {
+    "titulo": "El Anómalo: solo se acerca cuando te paras",
+    "cuando": "2026-12-02T09:00:00+01:00"
+   },
+   "ultimo": {
+    "titulo": "Nivel 10: el campo donde no debes cavar",
+    "cuando": "2026-12-01T16:33:00+01:00"
+   },
+   "error": false
+  },
+  "youtube": {
+   "hora": "10:05",
+   "cola": 8,
+   "siguiente": {
+    "titulo": "Nivel 10: el campo donde no debes cavar",
+    "cuando": "2026-12-04T10:05:00+01:00"
+   },
+   "ultimo": null,
+   "error": false
+  }
+ }
+}
