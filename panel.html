@@ -1,6 +1,6 @@
 <!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Cola · Publicador Liminal</title><link rel="stylesheet" href="estilo.css"></head><body>
+<title>Cola · Publicador Liminal</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&display=swap"><link rel="stylesheet" href="estilo.css"><link rel="stylesheet" href="panel.css"></head><body class="panel">
 <nav><ul><li><a href="./">Portada</a></li><li><a href="panel.html" aria-current="page">Cola</a></li></ul></nav>
 <main>
 <h1>Cola de publicación</h1>
@@ -30,7 +30,7 @@
 <script>
 const fmt = iso => new Date(iso).toLocaleString("es-ES", {timeZone: "Europe/Madrid", weekday: "long", day: "numeric",
   month: "long", hour: "2-digit", minute: "2-digit"});
-fetch("estado.json?" + Date.now()).then(r => r.json()).then(e => {
+(window.ESTADO ? Promise.resolve(window.ESTADO) : fetch("estado.json?" + Date.now()).then(r => r.json())).then(e => {
   for (const red of ["instagram", "youtube"]) {
     const d = e.redes[red], s = document.getElementById(red), q = sel => s.querySelector(sel);
     const lleno = Math.max(e.tanda || 8, d.cola);

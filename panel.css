@@ -1,0 +1,96 @@
+/* Rebranding del panel de la cola: fondo con profundidad, bordes animados con el color de cada red y barras con
+   degradado en movimiento. Solo lo carga panel.html; la portada y las páginas legales no cambian. */
+@property --giro { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+
+:root {
+  --ig-1: #feda75; --ig-2: #fa7e1e; --ig-3: #d62976; --ig-4: #962fbf; --ig-5: #4f5bd5;
+  --yt-1: #ff0000; --yt-2: #ff4e45; --yt-3: #c4302b; --yt-4: #ff8a80;
+}
+
+/* Fondo: viñeta cálida + dos focos de color de las redes muy apagados + rejilla en perspectiva que se pierde */
+body.panel {
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse 60% 45% at 18% 12%, rgba(214, 41, 118, .16), transparent 70%),
+    radial-gradient(ellipse 55% 40% at 85% 20%, rgba(255, 0, 0, .13), transparent 70%),
+    radial-gradient(ellipse 120% 80% at 50% 110%, #000 30%, transparent 70%),
+    radial-gradient(ellipse 140% 100% at 50% 0%, #1b1916 0%, #0b0a09 60%, #050505 100%);
+  background-attachment: fixed;
+  position: relative;
+  overflow-x: hidden;
+}
+body.panel::before {
+  content: ""; position: fixed; inset: auto -50% -10% -50%; height: 60vh; z-index: 0; pointer-events: none;
+  background:
+    repeating-linear-gradient(90deg, rgba(217, 180, 74, .09) 0 1px, transparent 1px 80px),
+    repeating-linear-gradient(0deg, rgba(217, 180, 74, .09) 0 1px, transparent 1px 80px);
+  transform: perspective(600px) rotateX(62deg);
+  transform-origin: 50% 100%;
+  mask-image: linear-gradient(to top, rgba(0, 0, 0, .9), transparent 85%);
+  -webkit-mask-image: linear-gradient(to top, rgba(0, 0, 0, .9), transparent 85%);
+  animation: avanza 6s linear infinite;
+}
+body.panel::after {   /* grano de cinta */
+  content: ""; position: fixed; inset: 0; z-index: 0; pointer-events: none; opacity: .06;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+body.panel nav, body.panel main { position: relative; z-index: 1; }
+body.panel nav { background: rgba(10, 10, 9, .55); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
+
+/* Tarjetas: borde de 2 px que gira con los colores de su red, y un halo del mismo color.
+   ::before = relleno opaco + borde (encima); ::after = halo desenfocado (debajo, solo asoma por fuera). */
+.panel .red {
+  --c1: var(--yt-1); --c2: var(--yt-2); --c3: var(--yt-3); --c4: var(--yt-4); --c5: var(--yt-1);
+  position: relative; isolation: isolate; min-width: 0;
+  background: none; border: 0; border-radius: 16px;
+  box-shadow: 0 18px 40px -18px rgba(0, 0, 0, .9);
+}
+.panel #instagram { --c1: var(--ig-1); --c2: var(--ig-2); --c3: var(--ig-3); --c4: var(--ig-4); --c5: var(--ig-5); }
+.panel .red::before, .panel .red::after { content: ""; position: absolute; border-radius: 16px; }
+.panel .red::before {
+  inset: 0; z-index: -1; border: 2px solid transparent;
+  background:
+    linear-gradient(180deg, #1d1b19, #111010) padding-box,
+    conic-gradient(from var(--giro), var(--c1), var(--c2), var(--c3), var(--c4), var(--c5), var(--c1)) border-box;
+  animation: gira 6s linear infinite;
+}
+.panel .red::after {
+  inset: 2px; z-index: -2; filter: blur(16px); opacity: .5;
+  background: conic-gradient(from var(--giro), var(--c1), var(--c2), var(--c3), var(--c4), var(--c5), var(--c1));
+  animation: gira 6s linear infinite, late 3s ease-in-out infinite;
+}
+.panel .red header h2 { letter-spacing: .01em; }
+.panel .red header svg { filter: drop-shadow(0 0 8px color-mix(in srgb, var(--c3) 55%, transparent)); }
+.panel .cifra strong {   /* número en Anton, la letra de las portadas, con el color principal de su red */
+  font: 2.4rem/1 "Anton", Impact, sans-serif; letter-spacing: .02em;
+  color: var(--c3); text-shadow: 0 0 18px color-mix(in srgb, var(--c3) 45%, transparent);
+}
+
+/* Barra más ancha con degradado animado y brillo que la recorre */
+.panel .barra { height: 16px; border-radius: 8px; background: rgba(255, 255, 255, .06);
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, .6); }
+.panel .barra span {
+  position: relative; border-radius: 8px; overflow: hidden;
+  background: linear-gradient(90deg, var(--c1), var(--c2), var(--c3), var(--c4), var(--c5), var(--c1));
+  background-size: 300% 100%;
+  animation: fluye 5s linear infinite;
+  box-shadow: 0 0 14px color-mix(in srgb, var(--c3) 70%, transparent);
+}
+.panel .barra span::after {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(100deg, transparent 20%, rgba(255, 255, 255, .55) 45%, transparent 60%);
+  transform: translateX(-100%); animation: destello 2.8s ease-in-out infinite;
+}
+.panel .barra.poca span { background: linear-gradient(90deg, #e5604d, #ff9b7a, #e5604d); background-size: 200% 100%; }
+
+@keyframes gira { to { --giro: 360deg; } }
+@keyframes late { 50% { opacity: .75; } }
+@keyframes fluye { to { background-position: 300% 0; } }
+@keyframes destello { 60%, 100% { transform: translateX(100%); } }
+@keyframes avanza { to { background-position: 0 80px; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .panel .red::before, .panel .red::after, .panel .barra span, .panel .barra span::after, body.panel::before {
+    animation: none;
+  }
+}
