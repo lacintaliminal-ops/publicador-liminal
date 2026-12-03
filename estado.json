@@ -1,17 +1,17 @@
 {
- "actualizado": "2026-12-02T17:11:08+01:00",
+ "actualizado": "2026-12-03T09:02:14+01:00",
  "tanda": 8,
  "redes": {
   "instagram": {
    "hora": "9:00",
-   "cola": 6,
+   "cola": 5,
    "siguiente": {
-    "titulo": "Nivel 11: una ciudad para millones donde no vive nadie",
-    "cuando": "2026-12-03T09:00:00+01:00"
+    "titulo": "Gemini Lunares: nunca lo mires a los ojos",
+    "cuando": "2026-12-04T09:00:00+01:00"
    },
    "ultimo": {
-    "titulo": "El Anómalo: solo se acerca cuando te paras",
-    "cuando": "2026-12-02T16:50+01:00"
+    "titulo": "Nivel 11: una ciudad para millones donde no vive nadie",
+    "cuando": "2026-12-03T09:02+01:00"
    },
    "error": false
   },
