@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T09:01:56+01:00",
+ "actualizado": "2026-12-04T10:01:08+01:00",
  "tanda": 8,
  "redes": {
   "instagram": {
@@ -17,12 +17,15 @@
   },
   "youtube": {
    "hora": "10:05",
-   "cola": 8,
+   "cola": 7,
    "siguiente": {
-    "titulo": "Nivel 10: el campo donde no debes cavar",
+    "titulo": "El Anómalo: solo se acerca cuando te paras",
     "cuando": "2026-12-04T10:05:00+01:00"
    },
-   "ultimo": null,
+   "ultimo": {
+    "titulo": "Nivel 10: el campo donde no debes cavar",
+    "cuando": "2026-12-04T10:01+01:00"
+   },
    "error": false
   }
  }
