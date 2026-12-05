@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T09:02:42+01:00",
+ "actualizado": "2026-12-05T10:01:01+01:00",
  "tanda": 8,
  "redes": {
   "instagram": {
@@ -17,14 +17,14 @@
   },
   "youtube": {
    "hora": "10:05",
-   "cola": 7,
+   "cola": 6,
    "siguiente": {
-    "titulo": "El Anómalo: solo se acerca cuando te paras",
+    "titulo": "Nivel 11: una ciudad para millones donde no vive nadie",
     "cuando": "2026-12-05T10:05:00+01:00"
    },
    "ultimo": {
-    "titulo": "Nivel 10: el campo donde no debes cavar",
-    "cuando": "2026-12-04T10:01+01:00"
+    "titulo": "El Anómalo: solo se acerca cuando te paras",
+    "cuando": "2026-12-05T10:00+01:00"
    },
    "error": false
   }
