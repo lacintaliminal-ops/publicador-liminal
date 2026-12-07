@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T09:01:55+01:00",
+ "actualizado": "2026-12-07T10:01:12+01:00",
  "tanda": 8,
  "redes": {
   "instagram": {
@@ -17,14 +17,14 @@
   },
   "youtube": {
    "hora": "10:05",
-   "cola": 5,
+   "cola": 4,
    "siguiente": {
-    "titulo": "Gemini Lunares: nunca lo mires a los ojos",
+    "titulo": "Nivel 14: el hospital del que solo sales siguiendo las flechas",
     "cuando": "2026-12-07T10:05:00+01:00"
    },
    "ultimo": {
-    "titulo": "Nivel 11: una ciudad para millones donde no vive nadie",
-    "cuando": "2026-12-06T10:00+01:00"
+    "titulo": "Gemini Lunares: nunca lo mires a los ojos",
+    "cuando": "2026-12-07T10:01+01:00"
    },
    "error": false
   }
