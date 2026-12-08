@@ -1,17 +1,14 @@
 {
- "actualizado": "2026-12-07T10:01:12+01:00",
+ "actualizado": "2026-12-08T09:01:54+01:00",
  "tanda": 8,
  "redes": {
   "instagram": {
    "hora": "9:00",
-   "cola": 1,
-   "siguiente": {
-    "titulo": "Refuse: estatuas que lloran y explotan",
-    "cuando": "2026-12-08T09:00:00+01:00"
-   },
+   "cola": 0,
+   "siguiente": null,
    "ultimo": {
-    "titulo": "Nivel 17: el barco donde el agua no es lo que te mata",
-    "cuando": "2026-12-07T09:01+01:00"
+    "titulo": "Refuse: estatuas que lloran y explotan",
+    "cuando": "2026-12-08T09:01+01:00"
    },
    "error": false
   },
@@ -20,7 +17,7 @@
    "cola": 4,
    "siguiente": {
     "titulo": "Nivel 14: el hospital del que solo sales siguiendo las flechas",
-    "cuando": "2026-12-07T10:05:00+01:00"
+    "cuando": "2026-12-08T10:05:00+01:00"
    },
    "ultimo": {
     "titulo": "Gemini Lunares: nunca lo mires a los ojos",
