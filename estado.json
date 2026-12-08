@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T09:01:54+01:00",
+ "actualizado": "2026-12-08T10:01:10+01:00",
  "tanda": 8,
  "redes": {
   "instagram": {
@@ -14,14 +14,14 @@
   },
   "youtube": {
    "hora": "10:05",
-   "cola": 4,
+   "cola": 3,
    "siguiente": {
-    "titulo": "Nivel 14: el hospital del que solo sales siguiendo las flechas",
+    "titulo": "El Cazador: el paciente que no quiere que salgas",
     "cuando": "2026-12-08T10:05:00+01:00"
    },
    "ultimo": {
-    "titulo": "Gemini Lunares: nunca lo mires a los ojos",
-    "cuando": "2026-12-07T10:01+01:00"
+    "titulo": "Nivel 14: el hospital del que solo sales siguiendo las flechas",
+    "cuando": "2026-12-08T10:01+01:00"
    },
    "error": false
   }
