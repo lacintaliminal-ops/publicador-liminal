@@ -1,11 +1,14 @@
 {
- "actualizado": "2026-12-08T10:01:10+01:00",
+ "actualizado": "2026-12-08T22:34:32+01:00",
  "tanda": 8,
  "redes": {
   "instagram": {
    "hora": "9:00",
-   "cola": 0,
-   "siguiente": null,
+   "cola": 8,
+   "siguiente": {
+    "titulo": "Nivel 45 | Backrooms",
+    "cuando": "2026-12-09T09:00:00+01:00"
+   },
    "ultimo": {
     "titulo": "Refuse: estatuas que lloran y explotan",
     "cuando": "2026-12-08T09:01+01:00"
@@ -14,10 +17,10 @@
   },
   "youtube": {
    "hora": "10:05",
-   "cola": 3,
+   "cola": 11,
    "siguiente": {
-    "titulo": "El Cazador: el paciente que no quiere que salgas",
-    "cuando": "2026-12-08T10:05:00+01:00"
+    "titulo": "Entidad del Nivel 14: The Hunter | Backrooms",
+    "cuando": "2026-12-09T10:05:00+01:00"
    },
    "ultimo": {
     "titulo": "Nivel 14: el hospital del que solo sales siguiendo las flechas",
