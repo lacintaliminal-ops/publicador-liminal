@@ -1,17 +1,17 @@
 {
- "actualizado": "2026-12-08T22:34:32+01:00",
+ "actualizado": "2026-12-09T09:02:46+01:00",
  "tanda": 8,
  "redes": {
   "instagram": {
    "hora": "9:00",
-   "cola": 8,
+   "cola": 7,
    "siguiente": {
-    "titulo": "Nivel 45 | Backrooms",
-    "cuando": "2026-12-09T09:00:00+01:00"
+    "titulo": "Entidad 17: Kats | Backrooms",
+    "cuando": "2026-12-10T09:00:00+01:00"
    },
    "ultimo": {
-    "titulo": "Refuse: estatuas que lloran y explotan",
-    "cuando": "2026-12-08T09:01+01:00"
+    "titulo": "Nivel 45 | Backrooms",
+    "cuando": "2026-12-09T09:02+01:00"
    },
    "error": false
   },
