@@ -1,17 +1,17 @@
 {
- "actualizado": "2026-12-09T10:01:11+01:00",
+ "actualizado": "2026-12-10T09:02:01+01:00",
  "tanda": 8,
  "redes": {
   "instagram": {
    "hora": "9:00",
-   "cola": 7,
+   "cola": 6,
    "siguiente": {
-    "titulo": "Entidad 17: Kats | Backrooms",
-    "cuando": "2026-12-10T09:00:00+01:00"
+    "titulo": "Nivel 210 | Backrooms",
+    "cuando": "2026-12-11T09:00:00+01:00"
    },
    "ultimo": {
-    "titulo": "Nivel 45 | Backrooms",
-    "cuando": "2026-12-09T09:02+01:00"
+    "titulo": "Entidad 17: Kats | Backrooms",
+    "cuando": "2026-12-10T09:02+01:00"
    },
    "error": false
   },
@@ -20,7 +20,7 @@
    "cola": 10,
    "siguiente": {
     "titulo": "Nivel 17 | Backrooms",
-    "cuando": "2026-12-09T10:05:00+01:00"
+    "cuando": "2026-12-10T10:05:00+01:00"
    },
    "ultimo": {
     "titulo": "Entidad del Nivel 14: The Hunter | Backrooms",
