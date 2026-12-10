@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T09:02:01+01:00",
+ "actualizado": "2026-12-10T10:01:07+01:00",
  "tanda": 8,
  "redes": {
   "instagram": {
@@ -17,14 +17,14 @@
   },
   "youtube": {
    "hora": "10:05",
-   "cola": 10,
+   "cola": 9,
    "siguiente": {
-    "titulo": "Nivel 17 | Backrooms",
+    "titulo": "Entidad 24: Refuse | Backrooms",
     "cuando": "2026-12-10T10:05:00+01:00"
    },
    "ultimo": {
-    "titulo": "Entidad del Nivel 14: The Hunter | Backrooms",
-    "cuando": "2026-12-09T10:01+01:00"
+    "titulo": "Nivel 17 | Backrooms",
+    "cuando": "2026-12-10T10:01+01:00"
    },
    "error": false
   }
