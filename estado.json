@@ -1,17 +1,17 @@
 {
- "actualizado": "2026-12-11T10:01:13+01:00",
+ "actualizado": "2026-12-12T09:02:11+01:00",
  "tanda": 8,
  "redes": {
   "instagram": {
    "hora": "9:00",
-   "cola": 5,
+   "cola": 4,
    "siguiente": {
-    "titulo": "Entidad 47: Mushroom Maw | Backrooms",
-    "cuando": "2026-12-12T09:00:00+01:00"
+    "titulo": "Nivel 13 | Backrooms",
+    "cuando": "2026-12-13T09:00:00+01:00"
    },
    "ultimo": {
-    "titulo": "Nivel 210 | Backrooms",
-    "cuando": "2026-12-11T09:02+01:00"
+    "titulo": "Entidad 47: Mushroom Maw | Backrooms",
+    "cuando": "2026-12-12T09:02+01:00"
    },
    "error": false
   },
@@ -20,7 +20,7 @@
    "cola": 8,
    "siguiente": {
     "titulo": "Nivel 45 | Backrooms",
-    "cuando": "2026-12-11T10:05:00+01:00"
+    "cuando": "2026-12-12T10:05:00+01:00"
    },
    "ultimo": {
     "titulo": "Entidad 24: Refuse | Backrooms",
