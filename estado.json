@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T09:02:44+01:00",
+ "actualizado": "2026-12-16T10:00:50+01:00",
  "tanda": 8,
  "redes": {
   "instagram": {
@@ -14,14 +14,14 @@
   },
   "youtube": {
    "hora": "10:05",
-   "cola": 4,
+   "cola": 3,
    "siguiente": {
-    "titulo": "Nivel 13 | Backrooms",
+    "titulo": "Entidad 29: Mannequins | Backrooms",
     "cuando": "2026-12-16T10:05:00+01:00"
    },
    "ultimo": {
-    "titulo": "Entidad 47: Mushroom Maw | Backrooms",
-    "cuando": "2026-12-15T10:00+01:00"
+    "titulo": "Nivel 13 | Backrooms",
+    "cuando": "2026-12-16T10:00+01:00"
    },
    "error": false
   }
