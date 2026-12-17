@@ -1,11 +1,14 @@
 {
- "actualizado": "2026-12-17T10:22:24+01:00",
+ "actualizado": "2026-12-17T12:29:01+01:00",
  "tanda": 8,
  "redes": {
   "instagram": {
    "hora": "9:00",
-   "cola": 0,
-   "siguiente": null,
+   "cola": 7,
+   "siguiente": {
+    "titulo": "Kavaroaches: la muerte que no duele",
+    "cuando": "2026-12-18T09:00:00+01:00"
+   },
    "ultimo": {
     "titulo": "Nivel 34: las cloacas por las que la gente sigue bajando",
     "cuando": "2026-12-17T10:22+01:00"
@@ -14,7 +17,7 @@
   },
   "youtube": {
    "hora": "10:05",
-   "cola": 3,
+   "cola": 10,
    "siguiente": {
     "titulo": "Nivel 18 | Backrooms",
     "cuando": "2026-12-18T10:05:00+01:00"
