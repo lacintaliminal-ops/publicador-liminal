@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T10:00:47+01:00",
+ "actualizado": "2026-12-17T10:22:24+01:00",
  "tanda": 8,
  "redes": {
   "instagram": {
@@ -7,17 +7,17 @@
    "cola": 0,
    "siguiente": null,
    "ultimo": {
-    "titulo": "Entidad 34: Blood Wasps | Backrooms",
-    "cuando": "2026-12-16T09:02+01:00"
+    "titulo": "Nivel 34: las cloacas por las que la gente sigue bajando",
+    "cuando": "2026-12-17T10:22+01:00"
    },
    "error": false
   },
   "youtube": {
    "hora": "10:05",
-   "cola": 2,
+   "cola": 3,
    "siguiente": {
     "titulo": "Nivel 18 | Backrooms",
-    "cuando": "2026-12-17T10:05:00+01:00"
+    "cuando": "2026-12-18T10:05:00+01:00"
    },
    "ultimo": {
     "titulo": "Entidad 29: Mannequins | Backrooms",
