@@ -1,17 +1,17 @@
 {
- "actualizado": "2026-12-17T12:29:18+01:00",
+ "actualizado": "2026-12-18T09:01:52+01:00",
  "tanda": 8,
  "redes": {
   "instagram": {
    "hora": "9:00",
-   "cola": 7,
+   "cola": 6,
    "siguiente": {
-    "titulo": "Kavaroaches: la muerte que no duele",
-    "cuando": "2026-12-18T09:00:00+01:00"
+    "titulo": "Nivel 108: ¿quién ata estas cadenas?",
+    "cuando": "2026-12-19T09:00:00+01:00"
    },
    "ultimo": {
-    "titulo": "Nivel 34: las cloacas por las que la gente sigue bajando",
-    "cuando": "2026-12-17T10:22+01:00"
+    "titulo": "Kavaroaches: la muerte que no duele",
+    "cuando": "2026-12-18T09:01+01:00"
    },
    "error": false
   },
