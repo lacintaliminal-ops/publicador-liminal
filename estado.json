@@ -1,17 +1,17 @@
 {
- "actualizado": "2026-12-18T10:00:52+01:00",
+ "actualizado": "2026-12-19T09:01:38+01:00",
  "tanda": 8,
  "redes": {
   "instagram": {
    "hora": "9:00",
-   "cola": 6,
+   "cola": 5,
    "siguiente": {
-    "titulo": "Nivel 108: ¿quién ata estas cadenas?",
-    "cuando": "2026-12-19T09:00:00+01:00"
+    "titulo": "Konelo: el día que les apuntamos con un arma",
+    "cuando": "2026-12-20T09:00:00+01:00"
    },
    "ultimo": {
-    "titulo": "Kavaroaches: la muerte que no duele",
-    "cuando": "2026-12-18T09:01+01:00"
+    "titulo": "Nivel 108: ¿quién ata estas cadenas?",
+    "cuando": "2026-12-19T09:01+01:00"
    },
    "error": false
   },
@@ -20,7 +20,7 @@
    "cola": 9,
    "siguiente": {
     "titulo": "Entidad 34: Blood Wasps | Backrooms",
-    "cuando": "2026-12-18T10:05:00+01:00"
+    "cuando": "2026-12-19T10:05:00+01:00"
    },
    "ultimo": {
     "titulo": "Nivel 18 | Backrooms",
