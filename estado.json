@@ -1,17 +1,17 @@
 {
- "actualizado": "2026-12-22T17:30:40+01:00",
+ "actualizado": "2026-12-23T09:01:39+01:00",
  "tanda": 8,
  "redes": {
   "instagram": {
    "hora": "9:00",
-   "cola": 10,
+   "cola": 9,
    "siguiente": {
-    "titulo": "Nivel 65: el skatepark del que nadie quiere irse",
-    "cuando": "2026-12-23T09:00:00+01:00"
+    "titulo": "Puertas depredadoras: esa puerta no estaba ahí",
+    "cuando": "2026-12-24T09:00:00+01:00"
    },
    "ultimo": {
-    "titulo": "Spines: el cadáver del que brotaban huesos",
-    "cuando": "2026-12-22T09:01+01:00"
+    "titulo": "Nivel 65: el skatepark del que nadie quiere irse",
+    "cuando": "2026-12-23T09:01+01:00"
    },
    "error": false
   },
