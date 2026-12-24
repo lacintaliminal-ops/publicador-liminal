@@ -1,17 +1,17 @@
 {
- "actualizado": "2026-12-23T10:01:03+01:00",
+ "actualizado": "2026-12-24T09:01:56+01:00",
  "tanda": 8,
  "redes": {
   "instagram": {
    "hora": "9:00",
-   "cola": 9,
+   "cola": 8,
    "siguiente": {
-    "titulo": "Puertas depredadoras: esa puerta no estaba ahí",
-    "cuando": "2026-12-24T09:00:00+01:00"
+    "titulo": "Nivel 92: el fuerte de mantas del que nadie quiere salir",
+    "cuando": "2026-12-25T09:00:00+01:00"
    },
    "ultimo": {
-    "titulo": "Nivel 65: el skatepark del que nadie quiere irse",
-    "cuando": "2026-12-23T09:01+01:00"
+    "titulo": "Puertas depredadoras: esa puerta no estaba ahí",
+    "cuando": "2026-12-24T09:01+01:00"
    },
    "error": false
   },
@@ -20,7 +20,7 @@
    "cola": 12,
    "siguiente": {
     "titulo": "Nivel 139: la carretera donde una farola apagada te salva",
-    "cuando": "2026-12-23T10:05:00+01:00"
+    "cuando": "2026-12-24T10:05:00+01:00"
    },
    "ultimo": {
     "titulo": "Konelo: el día que les apuntamos con un arma",
