@@ -1,17 +1,17 @@
 {
- "actualizado": "2026-12-24T10:00:52+01:00",
+ "actualizado": "2026-12-25T09:01:55+01:00",
  "tanda": 8,
  "redes": {
   "instagram": {
    "hora": "9:00",
-   "cola": 8,
+   "cola": 7,
    "siguiente": {
-    "titulo": "Nivel 92: el fuerte de mantas del que nadie quiere salir",
-    "cuando": "2026-12-25T09:00:00+01:00"
+    "titulo": "Cascanueces: si oyes crujir la madera, ya te ha visto",
+    "cuando": "2026-12-26T09:00:00+01:00"
    },
    "ultimo": {
-    "titulo": "Puertas depredadoras: esa puerta no estaba ahí",
-    "cuando": "2026-12-24T09:01+01:00"
+    "titulo": "Nivel 92: el fuerte de mantas del que nadie quiere salir",
+    "cuando": "2026-12-25T09:01+01:00"
    },
    "error": false
   },
@@ -20,7 +20,7 @@
    "cola": 11,
    "siguiente": {
     "titulo": "Spines: el cadáver del que brotaban huesos",
-    "cuando": "2026-12-24T10:05:00+01:00"
+    "cuando": "2026-12-25T10:05:00+01:00"
    },
    "ultimo": {
     "titulo": "Nivel 139: la carretera donde una farola apagada te salva",
