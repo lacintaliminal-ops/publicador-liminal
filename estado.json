@@ -1,17 +1,17 @@
 {
- "actualizado": "2026-12-25T10:00:47+01:00",
+ "actualizado": "2026-12-26T09:02:11+01:00",
  "tanda": 8,
  "redes": {
   "instagram": {
    "hora": "9:00",
-   "cola": 7,
+   "cola": 6,
    "siguiente": {
-    "titulo": "Cascanueces: si oyes crujir la madera, ya te ha visto",
-    "cuando": "2026-12-26T09:00:00+01:00"
+    "titulo": "Nivel 157: la señal que se multiplica si te acercas",
+    "cuando": "2026-12-27T09:00:00+01:00"
    },
    "ultimo": {
-    "titulo": "Nivel 92: el fuerte de mantas del que nadie quiere salir",
-    "cuando": "2026-12-25T09:01+01:00"
+    "titulo": "Cascanueces: si oyes crujir la madera, ya te ha visto",
+    "cuando": "2026-12-26T09:02+01:00"
    },
    "error": false
   },
@@ -20,7 +20,7 @@
    "cola": 10,
    "siguiente": {
     "titulo": "Nivel 65: el skatepark del que nadie quiere irse",
-    "cuando": "2026-12-25T10:05:00+01:00"
+    "cuando": "2026-12-26T10:05:00+01:00"
    },
    "ultimo": {
     "titulo": "Spines: el cadáver del que brotaban huesos",
