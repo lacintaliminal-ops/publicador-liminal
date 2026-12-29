@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T09:01:57+01:00",
+ "actualizado": "2026-12-29T10:00:49+01:00",
  "tanda": 8,
  "redes": {
   "instagram": {
@@ -17,14 +17,14 @@
   },
   "youtube": {
    "hora": "10:05",
-   "cola": 7,
+   "cola": 6,
    "siguiente": {
-    "titulo": "Cascanueces: si oyes crujir la madera, ya te ha visto",
+    "titulo": "Nivel 157: la señal que se multiplica si te acercas",
     "cuando": "2026-12-29T10:05:00+01:00"
    },
    "ultimo": {
-    "titulo": "Nivel 92: el fuerte de mantas del que nadie quiere salir",
-    "cuando": "2026-12-28T10:00+01:00"
+    "titulo": "Cascanueces: si oyes crujir la madera, ya te ha visto",
+    "cuando": "2026-12-29T10:00+01:00"
    },
    "error": false
   }
