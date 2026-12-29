@@ -1,17 +1,17 @@
 {
- "actualizado": "2026-12-28T10:00:47+01:00",
+ "actualizado": "2026-12-29T09:01:57+01:00",
  "tanda": 8,
  "redes": {
   "instagram": {
    "hora": "9:00",
-   "cola": 4,
+   "cola": 3,
    "siguiente": {
-    "titulo": "Nivel 718: el sanatorio donde solo cabes tú",
-    "cuando": "2026-12-29T09:00:00+01:00"
+    "titulo": "Radio Demon: la radio que pide ayuda",
+    "cuando": "2026-12-30T09:00:00+01:00"
    },
    "ultimo": {
-    "titulo": "Chatterers: si te llama, contesta",
-    "cuando": "2026-12-28T09:01+01:00"
+    "titulo": "Nivel 718: el sanatorio donde solo cabes tú",
+    "cuando": "2026-12-29T09:01+01:00"
    },
    "error": false
   },
@@ -20,7 +20,7 @@
    "cola": 7,
    "siguiente": {
     "titulo": "Cascanueces: si oyes crujir la madera, ya te ha visto",
-    "cuando": "2026-12-28T10:05:00+01:00"
+    "cuando": "2026-12-29T10:05:00+01:00"
    },
    "ultimo": {
     "titulo": "Nivel 92: el fuerte de mantas del que nadie quiere salir",
