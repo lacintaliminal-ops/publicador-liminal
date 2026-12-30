@@ -1,17 +1,17 @@
 {
- "actualizado": "2026-12-29T10:00:49+01:00",
+ "actualizado": "2026-12-30T09:01:39+01:00",
  "tanda": 8,
  "redes": {
   "instagram": {
    "hora": "9:00",
-   "cola": 3,
+   "cola": 2,
    "siguiente": {
-    "titulo": "Radio Demon: la radio que pide ayuda",
-    "cuando": "2026-12-30T09:00:00+01:00"
+    "titulo": "Nivel 330: el hotel donde el agua obedece a la luz",
+    "cuando": "2026-12-31T09:00:00+01:00"
    },
    "ultimo": {
-    "titulo": "Nivel 718: el sanatorio donde solo cabes tú",
-    "cuando": "2026-12-29T09:01+01:00"
+    "titulo": "Radio Demon: la radio que pide ayuda",
+    "cuando": "2026-12-30T09:01+01:00"
    },
    "error": false
   },
@@ -20,7 +20,7 @@
    "cola": 6,
    "siguiente": {
     "titulo": "Nivel 157: la señal que se multiplica si te acercas",
-    "cuando": "2026-12-29T10:05:00+01:00"
+    "cuando": "2026-12-30T10:05:00+01:00"
    },
    "ultimo": {
     "titulo": "Cascanueces: si oyes crujir la madera, ya te ha visto",
