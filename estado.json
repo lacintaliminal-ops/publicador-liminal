@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T09:02:02+01:00",
+ "actualizado": "2026-12-31T10:00:53+01:00",
  "tanda": 8,
  "redes": {
   "instagram": {
@@ -17,14 +17,14 @@
   },
   "youtube": {
    "hora": "10:05",
-   "cola": 5,
+   "cola": 4,
    "siguiente": {
-    "titulo": "Chatterers: si te llama, contesta",
+    "titulo": "Nivel 718: el sanatorio donde solo cabes tú",
     "cuando": "2026-12-31T10:05:00+01:00"
    },
    "ultimo": {
-    "titulo": "Nivel 157: la señal que se multiplica si te acercas",
-    "cuando": "2026-12-30T10:00+01:00"
+    "titulo": "Chatterers: si te llama, contesta",
+    "cuando": "2026-12-31T10:00+01:00"
    },
    "error": false
   }
