@@ -1,17 +1,17 @@
 {
- "actualizado": "2026-12-30T10:00:51+01:00",
+ "actualizado": "2026-12-31T09:02:02+01:00",
  "tanda": 8,
  "redes": {
   "instagram": {
    "hora": "9:00",
-   "cola": 2,
+   "cola": 1,
    "siguiente": {
-    "titulo": "Nivel 330: el hotel donde el agua obedece a la luz",
-    "cuando": "2026-12-31T09:00:00+01:00"
+    "titulo": "Warding Phantasms: los peces de fuego que te sacan del peligro",
+    "cuando": "2027-01-01T09:00:00+01:00"
    },
    "ultimo": {
-    "titulo": "Radio Demon: la radio que pide ayuda",
-    "cuando": "2026-12-30T09:01+01:00"
+    "titulo": "Nivel 330: el hotel donde el agua obedece a la luz",
+    "cuando": "2026-12-31T09:02+01:00"
    },
    "error": false
   },
@@ -20,7 +20,7 @@
    "cola": 5,
    "siguiente": {
     "titulo": "Chatterers: si te llama, contesta",
-    "cuando": "2026-12-30T10:05:00+01:00"
+    "cuando": "2026-12-31T10:05:00+01:00"
    },
    "ultimo": {
     "titulo": "Nivel 157: la señal que se multiplica si te acercas",
