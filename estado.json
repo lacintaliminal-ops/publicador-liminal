@@ -1,26 +1,26 @@
 {
- "actualizado": "2026-12-31T10:00:53+01:00",
+ "actualizado": "2027-01-01T09:02:37+01:00",
  "tanda": 8,
  "redes": {
   "instagram": {
    "hora": "9:00",
-   "cola": 1,
+   "cola": 8,
    "siguiente": {
-    "titulo": "Warding Phantasms: los peces de fuego que te sacan del peligro",
-    "cuando": "2027-01-01T09:00:00+01:00"
+    "titulo": "Nivel 30: el parque acuático donde cada vez falta algo",
+    "cuando": "2027-01-02T09:00:00+01:00"
    },
    "ultimo": {
-    "titulo": "Nivel 330: el hotel donde el agua obedece a la luz",
-    "cuando": "2026-12-31T09:02+01:00"
+    "titulo": "Warding Phantasms: los peces de fuego que te sacan del peligro",
+    "cuando": "2027-01-01T09:02+01:00"
    },
    "error": false
   },
   "youtube": {
    "hora": "10:05",
-   "cola": 4,
+   "cola": 12,
    "siguiente": {
     "titulo": "Nivel 718: el sanatorio donde solo cabes tú",
-    "cuando": "2026-12-31T10:05:00+01:00"
+    "cuando": "2027-01-01T10:05:00+01:00"
    },
    "ultimo": {
     "titulo": "Chatterers: si te llama, contesta",
